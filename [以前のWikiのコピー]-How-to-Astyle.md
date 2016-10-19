@@ -1,8 +1,6 @@
 ## ソース整形時に実行するコマンド
 astyle --style=1tbs -p -H -U < before.c > after.c
 
-**副作用や改善案が見つかったら JIRAの AIZUDV-610に記載お願いします。**
-
 ### オプションの意味
 --style : {} とif - elseのブロックのスタイル。4 spaceインデント<br>
 -p : オペレータ前後にスペース挿入<br>
