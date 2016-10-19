@@ -4,8 +4,9 @@ A. プロキシを正しく設定していないと表示される。<br>
 以下の2つの設定がされているか確認してください。
 
     $ git config --list
-    http.proxy=proxy.kanto.sony.co.jp:10080
-    https.proxy=proxy.kanto.sony.co.jp:10080
+    http.proxy=xxxxx:10080
+    https.proxy=xxxxx:10080
+xxxxxは、proxyのURLを設定して下さい。
 設定されていない場合は、設定してください（設定箇所はツールによって異なります）。
 
     Q.  エラー: fatal: Authentication failed
